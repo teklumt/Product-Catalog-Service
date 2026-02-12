@@ -76,7 +76,8 @@ export SPANNER_DATABASE_ID=product-catalog
 # Run E2E tests
 make test
 ```
-<img width="439" height="139" alt="image" src="https://github.com/user-attachments/assets/cb6c1c16-9388-476a-862b-66f4dd4044a0" />
+<img width="497" height="154" alt="image" src="https://github.com/user-attachments/assets/ce1e034e-448e-4c26-ab10-8ea91cc8b04b" />
+
 
 
 ### Run Server
@@ -180,4 +181,5 @@ Unit tests cover:
 ## License
 
 MIT
+
 
